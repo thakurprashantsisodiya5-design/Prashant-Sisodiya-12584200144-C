@@ -1,0 +1,47 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #0c192c;
+  color: #f8fafc;
+  line-height: 1.6;
+}
+a { color: #22d3ee; text-decoration: none; }
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 20px 24px;
+}
+.nav-links { display: flex; gap: 20px; font-weight: 600; }
+.hero {
+  max-width: 1060px;
+  margin: 24px auto 48px;
+  padding: 48px 24px;
+  background: linear-gradient(135deg, #172554, #1e3a8a);
+  border-radius: 20px;
+  border: 1px solid #16a34a;
+}
+.hero h1 { font-size: 2.5rem; margin-bottom: 8px; }
+.hero .role { color: #22d3ee; font-size: 1.2rem; font-weight: 600; margin-bottom: 10px; }
+.hero .edu { color: #bae6fd; margin-bottom: 16px; }
+.section { max-width: 1060px; margin: 0 auto 48px; padding: 0 24px; }
+.section h2 { font-size: 1.6rem; margin-bottom: 18px; border-bottom: 2px solid #16a34a; padding-bottom: 8px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; }
+.card {
+  background: #172554;
+  border: 1px solid #16a34a;
+  border-radius: 14px;
+  padding: 20px;
+}
+.card h3 { color: #f8fafc; margin-bottom: 6px; }
+.stack { color: #22d3ee; font-size: 0.85rem; font-weight: 600; margin-bottom: 8px; display: block; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.tag { background: #0c192c; border: 1px solid #16a34a; padding: 4px 10px; border-radius: 999px; font-size: 0.82rem; color: #e0f2fe; }
+.contact-form { background: #172554; padding: 24px; border-radius: 14px; max-width: 560px; border: 1px solid #16a34a; }
+.contact-form input, .contact-form textarea {
+  width: 100%; padding: 10px; margin: 8px 0 14px; border-radius: 8px; border: 1px solid #475569; background: #0c192c; color: #fff;
+}
+.btn { background: #16a34a; color: #fff; border: none; padding: 10px 18px; border-radius: 8px; font-weight: 600; cursor: pointer; }
+footer { text-align: center; padding: 24px; color: #94a3b8; font-size: 0.9rem; }
